@@ -6,18 +6,18 @@ WeaponData
 		"grenade"
 		{
 			"font"	"GrenadeIcons"
-			"character"	"F"
+			"character"	"T"
 		}
 		"ammo"
 		{
 			"font"	"GrenadeAmmoIcons"
-			"character"	"F"
+			"character"	"T"
 		}
 
 		"deathnotice"
 		{
 			"font"	"StatusGlyphsSmall"
-			"character"	"F"
+			"character"	"T"
 		}
 	}
 	"printname" 	"#FF_WPNHUD_FLAREGREN"
