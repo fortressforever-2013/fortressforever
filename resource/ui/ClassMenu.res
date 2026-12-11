@@ -6,7 +6,7 @@
 		"fieldName"		"class"
 		"xpos"			"f0"	// 0
 		"ypos"			"0"
-		"wide"			"640"	// 640
+		"wide"			"f0"	// 640
 		"tall"			"480"
 		"autoResize"	"0"
 		"pinCorner"		"0"

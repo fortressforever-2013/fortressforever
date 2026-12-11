@@ -33,7 +33,7 @@
 	{
 		"ControlName"	"Section"
 		"fieldName"		"TeamSelection"
-		"xpos"			"72" 	// 12
+		"xpos"			"c-312" 	// 12
 		"ypos"			"108"
 		"wide"			"156" 	// 616
 		"tall"			"330"
@@ -72,7 +72,7 @@
 	{
 		"ControlName"	"RichText"
 		"fieldName"		"MapInfo"
-		"xpos"			"238"
+		"xpos"			"c-144"
 		"ypos"			"136"
 		"wide"			"390"
 		"tall"			"290"
@@ -86,7 +86,7 @@
 	{
 		"ControlName"	"Section"
 		"fieldName"		"MapDescription"
-		"xpos"			"230" 	// 212
+		"xpos"			"c-152" 	// 212
 		"ypos"			"108" 	// 342
 		"wide"			"408" 	// 416
 		"tall"			"330" 	// 125
@@ -121,7 +121,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"BlueTeamButton"
-		"xpos"			"76"
+		"xpos"			"c-308"
 		"ypos"			"130"
 		"wide"			"148"
 		"tall"			"20"
@@ -141,7 +141,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"RedTeamButton"
-		"xpos"			"76"
+		"xpos"			"c-308"
 		"ypos"			"162"
 		"wide"			"148"
 		"tall"			"20"
@@ -161,7 +161,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"YellowTeamButton"
-		"xpos"			"76"
+		"xpos"			"c-308"
 		"ypos"			"194"
 		"wide"			"148"
 		"tall"			"20"
@@ -181,7 +181,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"GreenTeamButton"
-		"xpos"			"76"
+		"xpos"			"c-308"
 		"ypos"			"226"
 		"wide"			"148"
 		"tall"			"20"
@@ -201,7 +201,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"AutoAssignButton"
-		"xpos"			"76"
+		"xpos"			"c-308"
 		"ypos"			"258"
 		"wide"			"148"
 		"tall"			"20"
@@ -223,7 +223,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"SpectateButton"
-		"xpos"			"76"
+		"xpos"			"c-308"
 		"ypos"			"290"
 		"wide"			"148"
 		"tall"			"20"
@@ -243,7 +243,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"FlythroughButton"
-		"xpos"			"96"
+		"xpos"			"c-308"
 		"ypos"			"322"
 		"wide"			"96"
 		"tall"			"20"
@@ -264,7 +264,7 @@
 	{
 		"ControlName"	"Button"
 		"fieldName"		"CancelButton"
-		"xpos"			"76"
+		"xpos"			"c-308"
 		"ypos"			"354"
 		"wide"			"148"
 		"tall"			"20"
