@@ -793,6 +793,20 @@
 		"CompatibilityAttenuation"	"2.0"
 		"wave"	"weapons/sniperrifle/sniperrifle_zoomout.wav"
 	}
+	"SniperRifle.charge_start"
+	{
+	"channel"	"CHAN_WEAPON"
+	"volume"	"1.0"
+	"CompatibilityAttenuation"	"2.0"
+	"wave"	"weapons/sniperrifle/charge_start.wav"
+	}
+	"SniperRifle.charge_loop"
+	{
+	"channel"	"CHAN_WEAPON"
+	"volume"	"1.0"
+	"CompatibilityAttenuation"	"2.0"
+	"wave"	"weapons/sniperrifle/charge_loop.wav"
+	}
 //----------------
 //Auto Rifle, trying to make the snipers feel like they have a viable cq weapon.
 //----------------
